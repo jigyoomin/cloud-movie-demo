@@ -1,5 +1,5 @@
 #FROM java:8
-ARG TARGETARCH=arm64
+#ARG TARGETARCH=arm64
 FROM --platform=linux/${TARGETARCH} openjdk:9.0.1-11-jre
 ENV SPRING_ACTIVE_PROFILE dev
 ADD target/cloud-movie-demo-0.0.1-SNAPSHOT.war app.war
