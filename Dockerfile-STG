@@ -1,5 +1,5 @@
-FROM --platform=linux/${TARGETARCH} java:8
-#FROM openjdk:8-jdk
+# FROM --platform=linux/${TARGETARCH} java:8
+FROM azul/zulu-openjdk:11
 ENV SPRING_ACTIVE_PROFILE stage
 ADD target/cloud-movie-demo-0.0.1-SNAPSHOT.war app.war
 #ADD jennifer/agent.java agent.java
